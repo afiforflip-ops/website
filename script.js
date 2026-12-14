@@ -21,7 +21,7 @@
     const stage = document.querySelector('.globe-stage');
     if (!canvas || !labelsEl || !stage || !window.THREE) return;
     const CITIES = {
-      kul: { n: 'Kuala Lumpur', lat: 3.14, lon: 101.69 },
+      kul: { n: 'Klang Valley', lat: 3.14, lon: 101.69 },
       nl: { n: 'Netherlands', lat: 51.48, lon: 6.18 },
       kh: { n: 'Cambodia', lat: 11.56, lon: 104.92 },
       jp: { n: 'Japan', lat: 35.68, lon: 139.69 },
